@@ -14,7 +14,7 @@
 <img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/quartz_stick.png" width="250">
 
 ### Quartz Blocks
-<img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/quartz_block.png" width="250">
+<img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/quartz_block.png" width="250"><img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/quartz_pillar.png" width="250"><img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/chiseled_quartz.png" width="250"><img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/quartz_slab.png" width="250"><img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/quartz_stairs.png" width="250">
 
 ### Quartz Armor
 <img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/quartz_helmet.png" width="250"><img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/quartz_chestplate.png" width="250"><img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/quartz_leggings.png" width="250"><img src="https://github.com/Wavebrother/NetherEnhancement/blob/master/wiki_pics/quartz_boots.png" width="250">
