@@ -1,5 +1,5 @@
 ## Ender Porter
-<img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/items/ender_porter.png" width="200">
+<img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/items/ender_porter.png" width="200"><img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/ender_porter.png" width="250">
 
 The Ender Porter allows you to teleport to the block you are looking at, up to a certain range.
 
