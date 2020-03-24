@@ -5,4 +5,3 @@
 3 new Ender Pearls have been added: one for each tier. They currently are used only for crafting, however they will eventually be throwable as better (or worse) ender pearls.
 
 ## Config
-Nothing
