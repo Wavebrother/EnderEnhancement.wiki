@@ -1,7 +1,8 @@
 ## Ender Porter
 <img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/items/ender_porter.png" width="200">
 
-The Ender Porter allows you to teleport to the block you are looking at, up to a certain range.  
+The Ender Porter allows you to teleport to the block you are looking at, up to a certain range.
+
 It will only teleport you if the destination is safe, and will place you on the ground if possible (this may change in the future). It will not teleport you into water or lava.
 
 ## Entity Porter
