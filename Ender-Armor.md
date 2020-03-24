@@ -11,4 +11,5 @@ However, there are some drawbacks to obtaining the abilities of Endermen. When y
 
 ## Config
 The teleport range can be adjusted.
+
 The minimum amount of armor for water teleport can be adjusted or disabled.
