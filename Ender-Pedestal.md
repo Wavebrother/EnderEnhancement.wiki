@@ -1,6 +1,6 @@
 ## Ender Pedestal
 
-<img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/ender_fruit.png" height="200">
+<img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/ender_pedestal.png" height="200">
 
 The Ender Pedestal can hold either the [Item Accumulator](https://github.com/Wavebrother/EnderEnhancement/wiki/Item-Accumulator) or the [Enderman Agitator](https://github.com/Wavebrother/EnderEnhancement/wiki/Enderman-Agitator). 
 
