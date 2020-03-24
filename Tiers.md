@@ -1,4 +1,4 @@
-There are 4 tiers in Nether Enhancement: Quartz, Empowered, and Extreme.
+There are 4 tiers in Ender Enhancement: Dull, Ender, Empowered, and Extreme.
 
 Each tier gets better as you go up. For example, pickaxes get a higher harvesting level, more durability, and more speed.
 
