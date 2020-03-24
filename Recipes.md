@@ -1,3 +1,6 @@
+## Recipes
+Listed below are all of the recipes that are helpful. If the title is blue, you can click on the link to go to its wiki page.
+
 ### [Tier Conversions](https://github.com/Wavebrother/EnderEnhancement/wiki/Tiers)
 <img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/dull-ender.png" width="250"><img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/ender-empowered.png" width="250"><img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/empowered-extreme.png" width="250">
 
