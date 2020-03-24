@@ -5,8 +5,7 @@ Each tier gets better as you go up. For example, pickaxes get a higher harvestin
 
 <img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/dull-ender.png" width="150">
 <img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/ender-empowered.png" width="150">
-<img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/empowered-extreme.png" width="150">  
-
+<img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/empowered-extreme.png" width="150"><br/>
 
 <img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/extreme-empowered.png" width="150">
 <img src="https://github.com/Wavebrother/EnderEnhancement/blob/master/wiki_pics/empowered-ender.png" width="150">
