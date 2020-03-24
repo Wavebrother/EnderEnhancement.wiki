@@ -1,1 +1,1 @@
-Welcome to the Ender Enhancement wiki!
+Welcome to the Nether Enhancement wiki!
