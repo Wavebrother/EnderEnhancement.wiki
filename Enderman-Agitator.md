@@ -6,4 +6,4 @@ The Enderman Agitator will cause any endermen nearby to immediately try to attac
 As you increase tiers, the range increases.
 
 ## Config
-The amount of increase per tier can be adjusted.
+The base range can be adjusted. This is multiplied by the tier base modifier to produce the actual range.
